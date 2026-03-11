@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>org.example</groupId>
+  <artifactId>revapi</artifactId>
+  <version>1.0-SNAPSHOT</version>
+  <properties>
+    <jars.directory>D:/boshi_code/jcbjare/japicc</jars.directory>
+    <old.groupId>joda-time</old.groupId>
+    <old.artifactId>joda-time</old.artifactId>
+    <old.version>2.1</old.version>
+    <new.groupId>joda-time</new.groupId>
+    <new.artifactId>joda-time</new.artifactId>
+    <new.version>2.2</new.version>
+  </properties>
+  <!--  <repositories>-->
+  <!--    &lt;!&ndash; 官方中央仓库 &ndash;&gt;-->
+  <!--    <repository>-->
+  <!--      <id>central</id>-->
+  <!--      <url>https://repo.maven.apache.org/maven2</url>-->
+  <!--    </repository>-->
+  <!--    &lt;!&ndash; LoohpJames Bukkit 仓库 &ndash;&gt;-->
+  <!--    <repository>-->
+  <!--      <id>loohpjames-repo</id>-->
+  <!--      <url>https://repo.loohpjames.com/repository/</url>-->
+  <!--    </repository>-->
+  <!--    &lt;!&ndash; Spigot 官方快照仓库 &ndash;&gt;-->
+  <!--    <repository>-->
+  <!--      <id>spigot-repo</id>-->
+  <!--      <url>https://hub.spigotmc.org/nexus/content/repositories/snapshots/</url>-->
+  <!--    </repository>-->
+  <!--    &lt;!&ndash; MD5Net 官方仓库 &ndash;&gt;-->
+  <!--    <repository>-->
+  <!--      <id>md5net-repo</id>-->
+  <!--      <url>https://repo.md-5.net/content/repositories/public/</url>-->
+  <!--    </repository>-->
+  <!--  </repositories>-->
+  <build>
+    <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-dependency-plugin</artifactId>
+        <executions>
+          <execution>
+            <id>download-jars</id>
+            <phase>initialize</phase>
+            <goals>
+              <goal>copy</goal>
+            </goals>
+            <configuration>
+              <artifactItems>
+                <artifactItem>
+                  <groupId>${old.groupId}</groupId>
+                  <artifactId>${old.artifactId}</artifactId>
+                  <version>${old.version}</version>
+                  <outputDirectory>${jars.directory}</outputDirectory>
+                  <destFileName>${old.artifactId}-${old.version}.jar</destFileName>
+                </artifactItem>
+                <artifactItem>
+                  <groupId>${new.groupId}</groupId>
+                  <artifactId>${new.artifactId}</artifactId>
+                  <version>${new.version}</version>
+                  <outputDirectory>${jars.directory}</outputDirectory>
+                  <destFileName>${new.artifactId}-${new.version}.jar</destFileName>
+                </artifactItem>
+              </artifactItems>
+            </configuration>
+          </execution>
+        </executions>
+      </plugin>
+      <plugin>
+        <groupId>org.revapi</groupId>
+        <artifactId>revapi-maven-plugin</artifactId>
+        <version>0.15.0</version>
+        <configuration>
+          <oldArtifacts>
+            <artifact>${old.groupId}:${old.artifactId}:${old.version}</artifact>
+          </oldArtifacts>
+          <newArtifacts>
+            <artifact>${new.groupId}:${new.artifactId}:${new.version}</artifact>
+          </newArtifacts>
+        </configuration>
+        <dependencies>
+          <dependency>
+            <groupId>org.revapi</groupId>
+            <artifactId>revapi-java</artifactId>
+            <version>0.28.1</version>
+          </dependency>
+        </dependencies>
+        <executions>
+          <execution>
+            <id>check</id>
+            <goals>
+              <goal>check</goal>
+            </goals>
+          </execution>
+        </executions>
+      </plugin>
+    </plugins>
+  </build>
+</project>

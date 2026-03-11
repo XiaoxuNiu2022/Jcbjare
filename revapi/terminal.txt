@@ -1,0 +1,2 @@
+// 修改maven仓库地址后
+mvn initialize revapi:report

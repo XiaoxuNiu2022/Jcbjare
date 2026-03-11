@@ -1,0 +1,2 @@
+//下载两个版本jar包后
+perl japi-compliance-checker.pl -lib report -report-path japicc_report.html jedis-3.5.2.jar jedis-3.6.2.jar

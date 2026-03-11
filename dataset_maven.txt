@@ -1,0 +1,111 @@
+
+properties_to_update = {
+    # Maven Addresses for Older Versions of Software
+    'old.groupId': 'com.baomidou',
+    'old.artifactId': 'mybatis-plus',
+    'old.version': '3.3.1',
+
+    # Maven Addresses for New Versions of Software
+    'new.groupId': 'com.baomidou',
+    'new.artifactId': 'mybatis-plus',
+    'new.version': '3.4.2'
+}
+
+properties_to_update = {
+    # Maven Addresses for Older Versions of Software
+    'old.groupId': 'joda-time',
+    'old.artifactId': 'joda-time',
+    'old.version': '2.1',
+
+    # Maven Addresses for New Versions of Software
+    'new.groupId': 'joda-time',
+    'new.artifactId': 'joda-time',
+    'new.version': '2.2'
+}
+
+
+properties_to_update = {
+    # Maven Addresses for Older Versions of Software
+    'old.groupId': 'org.knowm.xchart',
+    'old.artifactId': 'xchart',
+    'old.version': '3.5.4',
+
+    # Maven Addresses for New Versions of Software
+    'new.groupId': 'org.knowm.xchart',
+    'new.artifactId': 'xchart',
+    'new.version': '3.6.1'
+}
+
+properties_to_update = {
+    # Maven Addresses for Older Versions of Software
+    'old.groupId': 'org.apache.mina',
+    'old.artifactId': 'mina-core',
+    'old.version': '2.1.6',
+
+    # Maven Addresses for New Versions of Software
+    'new.groupId': 'org.apache.mina',
+    'new.artifactId': 'mina-core',
+    'new.version': '2.2.1'
+}
+
+properties_to_update = {
+    # Maven Addresses for Older Versions of Software
+    'old.groupId': 'io.swagger',
+    'old.artifactId': 'swagger-core',
+    'old.version': '1.6.2',
+
+    # Maven Addresses for New Versions of Software
+    'new.groupId': 'io.swagger.core.v3',
+    'new.artifactId': 'swagger-core',
+    'new.version': '2.1.4'
+}
+
+properties_to_update = {
+    # Maven Addresses for Older Versions of Software
+    'old.groupId': 'org.apache.servicecomb',
+    'old.artifactId': 'java-chassis-core',
+    'old.version': '1.3.1',
+
+    # Maven Addresses for New Versions of Software
+    'new.groupId': 'org.apache.servicecomb',
+    'new.artifactId': 'java-chassis-core',
+    'new.version': '2.0.2'
+}
+
+
+properties_to_update = {
+    # Maven Addresses for Older Versions of Software
+    'old.groupId': 'org.lwjgl',
+    'old.artifactId': 'lwjgl',
+    'old.version': '3.2.3',
+
+    # Maven Addresses for New Versions of Software
+    'new.groupId': 'org.lwjgl',
+    'new.artifactId': 'lwjgl',
+    'new.version': '3.3.1'
+}
+
+
+properties_to_update = {
+    # Maven Addresses for Older Versions of Software
+    'old.groupId': 'redis.clients',
+    'old.artifactId': 'jedis',
+    'old.version': '3.5.2',
+
+    # Maven Addresses for New Versions of Software
+    'new.groupId': 'redis.clients',
+    'new.artifactId': 'jedis',
+    'new.version': '3.6.3'
+}
+
+properties_to_update = {
+    # Maven Addresses for Older Versions of Software
+    'old.groupId': 'org.apache.tomcat',
+    'old.artifactId': 'tomcat-catalina',
+    'old.version': '7.0.108',
+
+    # Maven Addresses for New Versions of Software
+    'new.groupId': 'org.apache.tomcat',
+    'new.artifactId': 'tomcat-catalina',
+    'new.version': '9.0.75'
+}
